@@ -1,0 +1,1 @@
+This page will go over planet configuration for Gnome Space Program and all relevant parameters.
