@@ -15,7 +15,7 @@ Example of a parameter config:
        "category": "TestData/TestCategory",
        "data": [
           "This is data!",
-          "In this case, the data is a dictionary.",
+          "In this case, the data is an array.",
           "But the data can be any Variant type!"
         ],
 
