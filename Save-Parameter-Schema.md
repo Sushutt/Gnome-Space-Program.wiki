@@ -9,11 +9,19 @@ Example of a parameter config:
   "configType": "saveParameters",
   "parameters": [
     {
-        "name": "exampleParam",
-        "selectable": true,
-        "resetOnLoad": false,
+       "name": "testData",
+       "resetOnLoad": false,
 
-        "data": "Hello! I am data!"
+       "category": "TestData/TestCategory",
+       "data": [
+          "This is data!",
+          "In this case, the data is a dictionary.",
+          "But the data can be any Variant type!"
+        ],
+
+       "selector": {
+         "arraySelectorType": "optionSingle"
+       }
     }
   ]
 }
