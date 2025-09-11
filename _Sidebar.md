@@ -3,3 +3,4 @@
 ### [Save Parameter Schema](https://github.com/Sushutt/Gnome-Space-Program/wiki/Save-Parameter-Schema)
 ### [Planetary Configuration](https://github.com/Sushutt/Gnome-Space-Program/wiki/Planet-Configuration)
 ### [Part Configuration](https://github.com/Sushutt/Gnome-Space-Program/wiki/Part-Configuration)
+### [Base Configs](https://github.com/Sushutt/Gnome-Space-Program/wiki/Part-Configuration)
