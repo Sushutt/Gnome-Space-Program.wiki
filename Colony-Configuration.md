@@ -16,6 +16,7 @@ Example of a base config. (In this case, it's the config for the default space c
 ```json
 {
     "configType": "Base",
+    "parent": "Gnobe",
     "blueprint": true,
     "name": "Gnome Space Center",
 
