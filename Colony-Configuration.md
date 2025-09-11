@@ -12,7 +12,7 @@ Bases (both starter bases and user-made ones) are also stored though JSON files.
 * Stored in the save folder (won't parse if it's outside of the selected save)
 * Should ideally never be used and instead be handled by the save system
 
-Example of a "base" config. (In this case, it's the config for the default space center):
+Example of a base config. (In this case, it's the config for the default space center):
 ```json
 {
     "configType": "Base",
