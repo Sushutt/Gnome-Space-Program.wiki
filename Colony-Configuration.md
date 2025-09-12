@@ -23,7 +23,7 @@ Example of a base config. (In this case, it's the config for the default space c
     "position": [0,0,600176.0],
     "rotation": [90,0,0],
 
-    "Buildings": {
+    "buildings": {
         "GSC_VAB": {
             "position": [0,0,0],
             "rotation": [0,0,0],
