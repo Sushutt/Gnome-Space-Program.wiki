@@ -7,3 +7,24 @@ Due to this however, there are some rules and standards that part mods must foll
 Some things of note that make modding easier include:
 1. A parameter within ActiveSave that loads parts regardless of chosen part pack.
 2. All stock parts and modules are present in the directory. The actual assets/scripts are loaded from its respective .pck however.
+
+## Parameters:
+| Parameter  | What it does |
+| - | - |
+| name | Internal name of the part (Unused..?) |
+| displayName | Name of the part that gets displayed |
+| category | The category which the part gets added to (in the craft editor) |
+| assets | Path to a Godot pck file that contains assets (look above for reference) |
+| partScene | Path to the part's scene. This gets instantiated |
+
+Example config:
+```json
+{
+    "configType": "PartDef",
+    "name": "Whatever_Part",
+    "displayName": "Whatever Part",
+    "category": "Awesome Parts",
+    "assets": "Stock/Parts/Awesome/AwesomePart/AwesomePart.pck",
+    "partScene": "Parts/Assets/AwesomePart/PARTMAIN.tscn",
+}
+```
