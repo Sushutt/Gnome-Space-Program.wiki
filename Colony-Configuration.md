@@ -28,7 +28,11 @@ Example of a base config. (In this case, it's the config for the default space c
             "position": [0,0,0],
             "rotation": [0,0,0],
             "scale": [1,1,1],
-            "destroyed": false
+            "destroyed": false,
+
+            "additionalData": {},
+
+            "attachedBuildings": {}
         }
     }
 }
